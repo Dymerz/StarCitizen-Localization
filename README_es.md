@@ -51,7 +51,7 @@
 | Chino (Simplificado)    | ![Static Badge](https://img.shields.io/badge/x.xx.x-LIVE-darkred)   | Esperando contribución                                                                                                              |
 | Chino (Tradicional)     | ![Static Badge](https://img.shields.io/badge/x.xx.x-LIVE-darkred)   | Esperando contribución                                                                                                              |
 | Japonés (Japón)         | ![Static Badge](https://img.shields.io/badge/x.xx.x-LIVE-darkred)   | Esperando contribución                                                                                                              |
-| Coreano (Corea del Sur) | ![Static Badge](https://img.shields.io/badge/4.10.2-LIVE-orange)   | Aquí |
+| Coreano (Corea del Sur) | ![Static Badge](https://img.shields.io/badge/5.0-LIVE-brightgreen)   | Aquí |
 | Polaco (Polonia)        | ![Static Badge](https://img.shields.io/badge/x.xx.x-LIVE-darkred)   | Esperando contribución
 
 ---

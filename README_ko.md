@@ -47,7 +47,7 @@
 | 중국어 - 간체            | ![Static Badge](https://img.shields.io/badge/x.xx.x-LIVE-darkred) | 기여 기다리는 중 |
 | 중국어 - 번체            | ![Static Badge](https://img.shields.io/badge/x.xx.x-LIVE-darkred) | 기여 기다리는 중 |
 | 일본어 - 일본            | ![Static Badge](https://img.shields.io/badge/x.xx.x-LIVE-darkred) | 기여 기다리는 중 |
-| 한국어 - 대한민국        | ![Static Badge](https://img.shields.io/badge/4.10.2-LIVE-brightgreen) | 이 저장소 |
+| 한국어 - 대한민국        | ![Static Badge](https://img.shields.io/badge/5.0-LIVE-brightgreen) | 이 저장소 |
 | 폴란드어 - 폴란드        | ![Static Badge](https://img.shields.io/badge/x.xx.x-LIVE-darkred) | 기여 기다리는 중 |
 
 ---

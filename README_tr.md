@@ -45,7 +45,7 @@
 | Çince - Basitlestirilmis | ![Static Badge](https://img.shields.io/badge/x.xx.x-LIVE-darkred) | Katki bekleniyor |
 | Çince - Geleneksel       | ![Static Badge](https://img.shields.io/badge/x.xx.x-LIVE-darkred) | Katki bekleniyor |
 | Japonca - Japonya         | ![Static Badge](https://img.shields.io/badge/x.xx.x-LIVE-darkred) | Katki bekleniyor |
-| Korece - Güney Kore       | ![Static Badge](https://img.shields.io/badge/4.10.2-LIVE-orange) | Burada |
+| Korece - Güney Kore       | ![Static Badge](https://img.shields.io/badge/5.0-LIVE-brightgreen) | Burada |
 | Lehçe - Polonya           | ![Static Badge](https://img.shields.io/badge/x.xx.x-LIVE-darkred) | Katki bekleniyor |
 
 ---
